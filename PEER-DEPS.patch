@@ -1,0 +1,13 @@
+--- /tmp/orig/scroll/package.json	1985-10-26 12:15:00.000000000 +0400
++++ /tmp/forks/ngx-page-scroll-core/package.json	2026-05-09 13:02:11.000000000 +0400
+@@ -24,8 +24,8 @@
+   },
+   "homepage": "https://github.com/Nolanus/ngx-page-scroll#readme",
+   "peerDependencies": {
+-    "@angular/common": "^20.2.2",
+-    "@angular/core": "^20.2.2"
++    "@angular/common": "^20.2.2 || ^21.0.0",
++    "@angular/core": "^20.2.2 || ^21.0.0"
+   },
+   "dependencies": {
+     "tslib": "^2.6.2"
